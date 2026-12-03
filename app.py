@@ -3,6 +3,7 @@ import math
 
 st.set_page_config(page_title="Algae Wealth + Turbine System", layout="wide")
 st.title("🌊🐟🌱 Algae Wealth + Fish-Turbine-Algae System")
+st.video("https://www.w3schools.com/html/mov_bbb.mp4")
 st.markdown("**By Oluyomi Abayomi | Day 2 Repo | Real System - 10m Head, 1000L/s**")
 
 tab1, tab2, tab3, tab4 = st.tabs(["⚡ Turbine Calculator", "🌱 Algae Business", "🐟 Fish-Turbine Loop", "🔌 Transformer & Dam"])
